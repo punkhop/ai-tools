@@ -2,6 +2,11 @@
 
 Newest first. Claude reads this when you say "check ai-tools for updates".
 
+## v1.3.2
+
+- **Orbit theme: the model menu in Settings shows full model names.** It was too narrow and cut them
+  off.
+
 ## v1.3.1
 
 - **Orbit theme: chat rows show Working and Waiting again, not only the timer.**
